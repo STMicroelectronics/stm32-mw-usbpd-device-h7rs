@@ -21,6 +21,37 @@ and Connector Specification, Revision 2.0 (August, 2019).
 
 # Update History
 
+<label for="collapse-section8" aria-hidden="true">V1.4.1 / 01-Dec-2026</label>
+<div>
+
+## Main Changes
+
+  Headline
+  --------
+  Low power mode fixes: Type-C events now wake up the port
+  Weak callback USBPD_HW_IF_TypeCEventDetected added to notify the application of a Type-C event
+  VBUS de-initialization added in error recovery
+
+## Known limitations
+
+  Outstanding bugs list : None
+
+  Requirements not met or planned in a forthcoming release : None
+
+## Supported Devices and boards
+
+  All STM32H7RSxx devices embedding USBPD IP
+
+## Backward compatibility
+
+  No compatibility break with previous version
+
+## Dependencies
+
+ This software release is compatible with USB-C Power Delivery Core Stack Library v5.4.2
+
+</div>
+
 <label for="collapse-section7" aria-hidden="true">V1.4.0 / 08-May-2026</label>
 <div>
 
